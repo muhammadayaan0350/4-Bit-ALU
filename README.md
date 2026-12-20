@@ -29,10 +29,7 @@ This project implements a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL. T
 ```
 
 ## Simulation Results
-
 The ALU was tested using a Verilog testbench with predefined input values.
-
-![ALU Waveform](waveform.png)
 
 ## Learning Outcomes
 - Understanding Verilog module design.
